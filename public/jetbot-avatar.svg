@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <radialGradient id="avatarBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#17301C" />
+      <stop offset="55%" stop-color="#091019" />
+      <stop offset="100%" stop-color="#05070B" />
+    </radialGradient>
+    <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A6F400" />
+      <stop offset="50%" stop-color="#76B900" />
+      <stop offset="100%" stop-color="#365E00" />
+    </linearGradient>
+    <linearGradient id="sweepBeam" x1="50%" y1="22%" x2="98%" y2="5%">
+      <stop offset="0%" stop-color="#A6F400" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#76B900" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="fisheyeGlass" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="40%" stop-color="#2563EB" />
+      <stop offset="80%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#3B0764" />
+    </radialGradient>
+    <linearGradient id="brassPillar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+    <linearGradient id="rimBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Emblem Frame -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#avatarBg)" stroke="#76B900" stroke-width="5" />
+  <rect x="16" y="16" width="224" height="224" rx="44" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.28" />
+
+  <!-- Radar Polar Grid -->
+  <circle cx="128" cy="126" r="96" stroke="#76B900" stroke-width="1.5" stroke-dasharray="6 6" stroke-opacity="0.3" />
+  <circle cx="128" cy="126" r="72" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.2" />
+  <line x1="32" y1="126" x2="224" y2="126" stroke="#76B900" stroke-width="1" stroke-opacity="0.15" />
+  <line x1="128" y1="30" x2="128" y2="222" stroke="#76B900" stroke-width="1" stroke-opacity="0.15" />
+
+  <!-- RPLIDAR 360 Laser Sweep Fan -->
+  <path d="M128 52 L228 22 L236 68 Z" fill="url(#sweepBeam)" />
+  <line x1="128" y1="52" x2="228" y2="28" stroke="#C4FF4D" stroke-width="3" stroke-linecap="round" />
+  <line x1="128" y1="52" x2="233" y2="48" stroke="#76B900" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75" />
+  <circle cx="198" cy="37" r="4" fill="#EF4444" />
+  <circle cx="198" cy="37" r="8" stroke="#EF4444" stroke-width="1.5" stroke-opacity="0.6" />
+
+  <!-- Dual SMA WiFi Antennas -->
+  <path d="M72 104 L54 34" stroke="#1E293B" stroke-width="8" stroke-linecap="round" />
+  <path d="M184 104 L202 34" stroke="#1E293B" stroke-width="8" stroke-linecap="round" />
+  <circle cx="54" cy="34" r="4.5" fill="#76B900" />
+  <circle cx="202" cy="34" r="4.5" fill="#76B900" />
+  <rect x="66" y="98" width="12" height="10" rx="2" fill="url(#brassPillar)" />
+  <rect x="178" y="98" width="12" height="10" rx="2" fill="url(#brassPillar)" />
+
+  <!-- Left Textured Off-Road Wheel -->
+  <g>
+    <rect x="28" y="128" width="34" height="76" rx="10" fill="#181C24" stroke="#475569" stroke-width="2.2" />
+    <path d="M30 140 L60 136 M30 152 L60 148 M30 164 L60 160 M30 176 L60 172 M30 188 L60 184" stroke="#090D14" stroke-width="4.5" stroke-linecap="round" />
+    <ellipse cx="45" cy="166" rx="8.5" ry="22" fill="url(#rimBlue)" />
+    <ellipse cx="45" cy="166" rx="4" ry="10" fill="#E2E8F0" />
+  </g>
+
+  <!-- Right Textured Off-Road Wheel -->
+  <g>
+    <rect x="194" y="128" width="34" height="76" rx="10" fill="#181C24" stroke="#475569" stroke-width="2.2" />
+    <path d="M196 136 L226 140 M196 148 L226 152 M196 160 L226 164 M196 172 L226 176 M196 184 L226 188" stroke="#090D14" stroke-width="4.5" stroke-linecap="round" />
+    <ellipse cx="211" cy="166" rx="8.5" ry="22" fill="url(#rimBlue)" />
+    <ellipse cx="211" cy="166" rx="4" ry="10" fill="#E2E8F0" />
+  </g>
+
+  <!-- Anodized Green Aluminum Base Chassis -->
+  <path d="M48 168 C48 144, 208 144, 208 168 L200 196 C188 222, 68 222, 56 196 Z" fill="url(#chassisGrad)" stroke="#C4FF4D" stroke-width="3" />
+  <ellipse cx="128" cy="214" rx="62" ry="8" fill="#76B900" fill-opacity="0.55" />
+
+  <!-- Brass Hex Standoffs -->
+  <rect x="74" y="76" width="9" height="88" fill="url(#brassPillar)" />
+  <rect x="173" y="76" width="9" height="88" fill="url(#brassPillar)" />
+  <rect x="92" y="70" width="7" height="80" fill="url(#brassPillar)" opacity="0.82" />
+  <rect x="157" y="70" width="7" height="80" fill="url(#brassPillar)" opacity="0.82" />
+
+  <!-- Expansion PCB & Jetson Nano Carrier Board -->
+  <polygon points="64,148 128,132 192,148 128,164" fill="#14532D" stroke="#4ADE80" stroke-width="2" />
+  <polygon points="62,122 128,104 194,122 128,140" fill="#166534" stroke="#86EFAC" stroke-width="2.4" />
+
+  <!-- Black Finned Heatsink & PWM Fan -->
+  <rect x="90" y="90" width="76" height="30" rx="4" fill="#0F172A" stroke="#475569" stroke-width="2" />
+  <line x1="100" y1="90" x2="100" y2="120" stroke="#334155" stroke-width="2.4" />
+  <line x1="110" y1="90" x2="110" y2="120" stroke="#334155" stroke-width="2.4" />
+  <line x1="120" y1="90" x2="120" y2="120" stroke="#334155" stroke-width="2.4" />
+  <line x1="136" y1="90" x2="136" y2="120" stroke="#334155" stroke-width="2.4" />
+  <line x1="146" y1="90" x2="146" y2="120" stroke="#334155" stroke-width="2.4" />
+  <line x1="156" y1="90" x2="156" y2="120" stroke="#334155" stroke-width="2.4" />
+
+  <!-- Visible PWM & I2C Wiring Harness -->
+  <path d="M160 114 C172 120, 172 134, 160 142" stroke="#38BDF8" stroke-width="2.8" fill="none" />
+  <path d="M164 114 C176 120, 176 134, 164 142" stroke="#FACC15" stroke-width="2.8" fill="none" />
+  <path d="M168 114 C180 120, 180 134, 168 142" stroke="#EF4444" stroke-width="2.8" fill="none" />
+
+  <!-- Top Lidar Deck Plate -->
+  <polygon points="58,78 128,60 198,78 128,96" fill="#15803D" stroke="#9BE600" stroke-width="2.8" />
+
+  <!-- RPLIDAR A1M8 Spinning Turret -->
+  <ellipse cx="128" cy="66" rx="42" ry="12" fill="#0F172A" stroke="#475569" stroke-width="2" />
+  <rect x="86" y="44" width="84" height="22" rx="6" fill="#1E293B" stroke="#334155" stroke-width="2" />
+  <ellipse cx="128" cy="44" rx="42" ry="12" fill="#111827" stroke="#76B900" stroke-width="3.2" />
+  <ellipse cx="128" cy="44" rx="22" ry="6.5" fill="#76B900" />
+  <circle cx="150" cy="55" r="5.5" fill="#C4FF4D" />
+
+  <!-- CSI FFC Ribbon Cable Arch -->
+  <path d="M106 112 C106 84, 128 84, 128 132" stroke="#F8FAFC" stroke-width="14" fill="none" stroke-linecap="round" />
+  <path d="M106 112 C106 84, 128 84, 128 132" stroke="#2563EB" stroke-width="3" stroke-dasharray="6 6" fill="none" />
+
+  <!-- Multi-Stage Fisheye CSI Camera Module -->
+  <g>
+    <rect x="100" y="136" width="56" height="48" rx="8" fill="#16A34A" stroke="#86EFAC" stroke-width="2.4" />
+    <circle cx="96" cy="158" r="7" fill="url(#brassPillar)" />
+    <circle cx="160" cy="158" r="7" fill="url(#brassPillar)" />
+    <rect x="104" y="140" width="48" height="44" rx="6" fill="#0F172A" stroke="#475569" stroke-width="2" />
+    <circle cx="128" cy="166" r="29" fill="#090D16" stroke="#76B900" stroke-width="4.2" />
+    <circle cx="128" cy="166" r="23" fill="url(#fisheyeGlass)" stroke="#1E293B" stroke-width="3" />
+    <path d="M114 154 A16 16 0 0 1 138 152" stroke="#E0F2FE" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <circle cx="136" cy="174" r="4" fill="#A855F7" fill-opacity="0.75" />
+  </g>
+</svg>

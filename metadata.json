@@ -1,0 +1,6 @@
+{
+  "name": "JetBot Nano 3D Studio & Nightfall Lab",
+  "description": "Mô phỏng 3D cấu tạo phần cứng, chức năng cơ bản CS2N, điều khiển vi sai của robot NVIDIA JetBot Nano (CMU Lớp 10A) kèm chế độ Game Kinh Dị Giải Đố sinh tồn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
