@@ -4,11 +4,13 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { createServer as createViteServer } from 'vite';
 import { GoogleGenAI, Modality } from '@google/genai';
-import {
+import type {
   LyriaModelId,
-  MusicGenreId,
+  MusicGenreId
+} from './src/audio/musicGenerator.ts';
+import {
   synthesizePromptTrackWavBytes
-} from './src/audio/musicGenerator';
+} from './src/audio/musicGenerator.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
